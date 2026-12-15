@@ -2,7 +2,7 @@
 class AppConstants {
   // ===== Welcome & Main Menu Messages =====
   static const String welcomeMessage = '=== Welcome to RetailFlow - Retail Business Management System ===';
-  static const String mainMenuTitle = '--- MAIN MENU DE HUGO ---';
+  static const String mainMenuTitle = '--- MAIN MENU DE HUGOdp ---';
   static const String menuOption1 = '1. Manage Products & Inventory';
   static const String menuOption2 = '2. Create New Order';
   static const String menuOption3 = '3. View Orders';
